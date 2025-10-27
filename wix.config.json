@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/wix-config.json",
+  "appId": "55243679-3017-4580-9107-1544eae1cff5",
+  "projectId": "heritage-iiif"
+}
